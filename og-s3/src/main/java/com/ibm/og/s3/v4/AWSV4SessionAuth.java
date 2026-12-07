@@ -5,15 +5,11 @@
 
 package com.ibm.og.s3.v4;
 
-import static com.google.common.base.Preconditions.checkArgument;
 import static com.google.common.base.Preconditions.checkNotNull;
 
 import javax.inject.Inject;
 import javax.inject.Named;
 
-import org.checkerframework.checker.units.qual.A;
-
-import com.google.common.cache.CacheBuilder;
 import com.ibm.og.api.AuthenticatedRequest;
 import com.ibm.og.api.DataType;
 import com.ibm.og.api.Request;
